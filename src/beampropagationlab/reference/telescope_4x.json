@@ -1,0 +1,5 @@
+{
+ "engine": "telescope",
+ "description": "4x expander, input waist in the front focal plane",
+ "inputs": {"waist_radius_mm": 0.5, "wavelength_nm": 633, "f1_mm": 60, "f2_mm": 240, "space_before_mm": 60, "space_after_mm": 240}
+}

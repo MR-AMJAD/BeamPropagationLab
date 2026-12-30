@@ -1,0 +1,1429 @@
+{
+ "python": "3.12.4",
+ "numpy": "2.5.5",
+ "package": "0.1.1rc4",
+ "limits_sha256": "f7cbfa00329092780f08ec58f59a795301fdf6dec682160f114e8dc9aa912e73",
+ "rows": [
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 1, distance 0 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 1.810526902931873e-15,
+   "reference": 0.0,
+   "error": 1.810526902931873e-15,
+   "status": "ok",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "field after the distance zero",
+   "case": "even, equal steps, index 1, distance 0 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.0,
+   "reference": 0.0,
+   "error": 0.0,
+   "status": "ok",
+   "id": "S01",
+   "limit": 0.0,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 1, distance 0.07 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.0628947634617806e-15,
+   "reference": 0.0,
+   "error": 2.0628947634617806e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "even, equal steps, index 1, distance 0.07 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998565,
+   "reference": 0.06456241032998565,
+   "error": 0.0,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 1, distance 0.4 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 1.8662915914787583e-15,
+   "reference": 0.0,
+   "error": 1.8662915914787583e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "even, equal steps, index 1, distance 0.4 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998565,
+   "reference": 0.06456241032998565,
+   "error": 0.0,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 1, distance 2.5 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 1.9183500560990245e-15,
+   "reference": 0.0,
+   "error": 1.9183500560990245e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "even, equal steps, index 1, distance 2.5 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998565,
+   "reference": 0.06456241032998565,
+   "error": 0.0,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 1, distance 40 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.8576114088871286e-14,
+   "reference": 0.0,
+   "error": 2.8576114088871286e-14,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "even, equal steps, index 1, distance 40 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998565,
+   "reference": 0.06456241032998565,
+   "error": 0.0,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 1.33, distance 0 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 3.843776261103583e-15,
+   "reference": 0.0,
+   "error": 3.843776261103583e-15,
+   "status": "ok",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "field after the distance zero",
+   "case": "even, equal steps, index 1.33, distance 0 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.0,
+   "reference": 0.0,
+   "error": 0.0,
+   "status": "ok",
+   "id": "S01",
+   "limit": 0.0,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 1.33, distance 0.07 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 3.572176009035959e-15,
+   "reference": 0.0,
+   "error": 3.572176009035959e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "even, equal steps, index 1.33, distance 0.07 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998564,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 1.33, distance 0.4 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 3.707655615621922e-15,
+   "reference": 0.0,
+   "error": 3.707655615621922e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "even, equal steps, index 1.33, distance 0.4 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998564,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 1.33, distance 2.5 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 3.57732532907452e-15,
+   "reference": 0.0,
+   "error": 3.57732532907452e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "even, equal steps, index 1.33, distance 2.5 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998564,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 1.33, distance 40 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.8303339110221686e-14,
+   "reference": 0.0,
+   "error": 2.8303339110221686e-14,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "even, equal steps, index 1.33, distance 40 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998564,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 1.5, distance 0 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.6847192349420634e-15,
+   "reference": 0.0,
+   "error": 2.6847192349420634e-15,
+   "status": "ok",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "field after the distance zero",
+   "case": "even, equal steps, index 1.5, distance 0 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.0,
+   "reference": 0.0,
+   "error": 0.0,
+   "status": "ok",
+   "id": "S01",
+   "limit": 0.0,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 1.5, distance 0.07 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.3557928023801794e-15,
+   "reference": 0.0,
+   "error": 2.3557928023801794e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "even, equal steps, index 1.5, distance 0.07 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998564,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 1.5, distance 0.4 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.4376364900078805e-15,
+   "reference": 0.0,
+   "error": 2.4376364900078805e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "even, equal steps, index 1.5, distance 0.4 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998564,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 1.5, distance 2.5 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.6645352591003757e-15,
+   "reference": 0.0,
+   "error": 2.6645352591003757e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "even, equal steps, index 1.5, distance 2.5 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998564,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 1.5, distance 40 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 4.2473286431692994e-14,
+   "reference": 0.0,
+   "error": 4.2473286431692994e-14,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "even, equal steps, index 1.5, distance 40 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998564,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 2.4, distance 0 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 4.0561862292687575e-15,
+   "reference": 0.0,
+   "error": 4.0561862292687575e-15,
+   "status": "ok",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "field after the distance zero",
+   "case": "even, equal steps, index 2.4, distance 0 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.0,
+   "reference": 0.0,
+   "error": 0.0,
+   "status": "ok",
+   "id": "S01",
+   "limit": 0.0,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 2.4, distance 0.07 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 4.136605174523152e-15,
+   "reference": 0.0,
+   "error": 4.136605174523152e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "even, equal steps, index 2.4, distance 0.07 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998565,
+   "reference": 0.06456241032998565,
+   "error": 0.0,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 2.4, distance 0.4 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 3.910927055358429e-15,
+   "reference": 0.0,
+   "error": 3.910927055358429e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "even, equal steps, index 2.4, distance 0.4 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998565,
+   "reference": 0.06456241032998565,
+   "error": 0.0,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 2.4, distance 2.5 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 4.051696290723504e-15,
+   "reference": 0.0,
+   "error": 4.051696290723504e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "even, equal steps, index 2.4, distance 2.5 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998565,
+   "reference": 0.06456241032998565,
+   "error": 0.0,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "even, equal steps, index 2.4, distance 40 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 4.231916197277543e-14,
+   "reference": 0.0,
+   "error": 4.231916197277543e-14,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "even, equal steps, index 2.4, distance 40 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998565,
+   "reference": 0.06456241032998565,
+   "error": 0.0,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 1, distance 0 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.619733954603798e-15,
+   "reference": 0.0,
+   "error": 2.619733954603798e-15,
+   "status": "ok",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "field after the distance zero",
+   "case": "odd, unequal steps, index 1, distance 0 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.0,
+   "reference": 0.0,
+   "error": 0.0,
+   "status": "ok",
+   "id": "S01",
+   "limit": 0.0,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 1, distance 0.07 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.3321291051203735e-15,
+   "reference": 0.0,
+   "error": 2.3321291051203735e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "odd, unequal steps, index 1, distance 0.07 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998566,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 1, distance 0.4 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.5484168351092406e-15,
+   "reference": 0.0,
+   "error": 2.5484168351092406e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "odd, unequal steps, index 1, distance 0.4 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998566,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 1, distance 2.5 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.474952318757157e-15,
+   "reference": 0.0,
+   "error": 2.474952318757157e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "odd, unequal steps, index 1, distance 2.5 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998566,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 1, distance 40 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 1.4376852336987715e-14,
+   "reference": 0.0,
+   "error": 1.4376852336987715e-14,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "odd, unequal steps, index 1, distance 40 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998566,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 1.33, distance 0 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 4.4703006468306866e-15,
+   "reference": 0.0,
+   "error": 4.4703006468306866e-15,
+   "status": "ok",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "field after the distance zero",
+   "case": "odd, unequal steps, index 1.33, distance 0 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.0,
+   "reference": 0.0,
+   "error": 0.0,
+   "status": "ok",
+   "id": "S01",
+   "limit": 0.0,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 1.33, distance 0.07 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 4.378348580738267e-15,
+   "reference": 0.0,
+   "error": 4.378348580738267e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "odd, unequal steps, index 1.33, distance 0.07 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998566,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 1.33, distance 0.4 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 4.399871591535051e-15,
+   "reference": 0.0,
+   "error": 4.399871591535051e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "odd, unequal steps, index 1.33, distance 0.4 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998566,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 1.33, distance 2.5 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 4.518327468205931e-15,
+   "reference": 0.0,
+   "error": 4.518327468205931e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "odd, unequal steps, index 1.33, distance 2.5 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998566,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 1.33, distance 40 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 1.426020863185402e-14,
+   "reference": 0.0,
+   "error": 1.426020863185402e-14,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "odd, unequal steps, index 1.33, distance 40 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998566,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 1.5, distance 0 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.563190689863171e-15,
+   "reference": 0.0,
+   "error": 2.563190689863171e-15,
+   "status": "ok",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "field after the distance zero",
+   "case": "odd, unequal steps, index 1.5, distance 0 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.0,
+   "reference": 0.0,
+   "error": 0.0,
+   "status": "ok",
+   "id": "S01",
+   "limit": 0.0,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 1.5, distance 0.07 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.5176617391872307e-15,
+   "reference": 0.0,
+   "error": 2.5176617391872307e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "odd, unequal steps, index 1.5, distance 0.07 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998566,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 1.5, distance 0.4 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.495459751937031e-15,
+   "reference": 0.0,
+   "error": 2.495459751937031e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "odd, unequal steps, index 1.5, distance 0.4 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998566,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 1.5, distance 2.5 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.487329430125076e-15,
+   "reference": 0.0,
+   "error": 2.487329430125076e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "odd, unequal steps, index 1.5, distance 2.5 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998566,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 1.5, distance 40 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 7.07151934311331e-15,
+   "reference": 0.0,
+   "error": 7.07151934311331e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "odd, unequal steps, index 1.5, distance 40 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998566,
+   "reference": 0.06456241032998565,
+   "error": 1.3877787807814457e-17,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 2.4, distance 0 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.886827763683946e-15,
+   "reference": 0.0,
+   "error": 2.886827763683946e-15,
+   "status": "ok",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "field after the distance zero",
+   "case": "odd, unequal steps, index 2.4, distance 0 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.0,
+   "reference": 0.0,
+   "error": 0.0,
+   "status": "ok",
+   "id": "S01",
+   "limit": 0.0,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 2.4, distance 0.07 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.9310728916085627e-15,
+   "reference": 0.0,
+   "error": 2.9310728916085627e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "odd, unequal steps, index 2.4, distance 0.07 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998565,
+   "reference": 0.06456241032998565,
+   "error": 0.0,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 2.4, distance 0.4 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.9888837459894945e-15,
+   "reference": 0.0,
+   "error": 2.9888837459894945e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "odd, unequal steps, index 2.4, distance 0.4 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998565,
+   "reference": 0.06456241032998565,
+   "error": 0.0,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 2.4, distance 2.5 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 3.0215859268282457e-15,
+   "reference": 0.0,
+   "error": 3.0215859268282457e-15,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "odd, unequal steps, index 2.4, distance 2.5 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998565,
+   "reference": 0.06456241032998565,
+   "error": 0.0,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "complex ratio of oblique orders",
+   "case": "odd, unequal steps, index 2.4, distance 40 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 2.8126136892878587e-14,
+   "reference": 0.0,
+   "error": 2.8126136892878587e-14,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "share of decaying light in the check",
+   "case": "odd, unequal steps, index 2.4, distance 40 wavelengths, 3 propagating and 5 decaying orders",
+   "value": 0.06456241032998565,
+   "reference": 0.06456241032998565,
+   "error": 0.0,
+   "status": "unreliable",
+   "id": "S01",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "reference by plane waves, paraxial, against the closed form",
+   "case": "diverging beam",
+   "value": 0.3934693402872827,
+   "reference": 0.3934693402873666,
+   "error": 2.1316282072803006e-13,
+   "id": "S02",
+   "limit": null,
+   "passed": null
+  },
+  {
+   "quantity": "exact against paraxial theory",
+   "case": "diverging beam",
+   "value": 0.39346897678940446,
+   "reference": 0.3934693402873666,
+   "error": 9.238279197187893e-07,
+   "id": "S02",
+   "limit": null,
+   "passed": null
+  },
+  {
+   "quantity": "power against the paraxial closed form",
+   "case": "angular spectrum, grid of A06",
+   "value": 0.3934689767888002,
+   "reference": 0.3934693402873666,
+   "error": 9.23829455379277e-07,
+   "status": "ok",
+   "estimate": 1.223135771762555e-07,
+   "id": "S02",
+   "limit": null,
+   "passed": null
+  },
+  {
+   "quantity": "power against a reference of the same theory",
+   "case": "angular spectrum, grid of A06",
+   "value": 0.3934689767888002,
+   "reference": 0.39346897678940446,
+   "error": 1.5356604876615165e-12,
+   "status": "ok",
+   "estimate": 1.223135771762555e-07,
+   "id": "S02",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "power against the paraxial closed form",
+   "case": "angular spectrum, half the step",
+   "value": 0.3934689767888836,
+   "reference": 0.3934693402873666,
+   "error": 9.238292435487239e-07,
+   "status": "ok",
+   "estimate": 7.71971449751487e-09,
+   "id": "S02",
+   "limit": null,
+   "passed": null
+  },
+  {
+   "quantity": "power against a reference of the same theory",
+   "case": "angular spectrum, half the step",
+   "value": 0.3934689767888836,
+   "reference": 0.39346897678940446,
+   "error": 1.3237189122605741e-12,
+   "status": "ok",
+   "estimate": 7.71971449751487e-09,
+   "id": "S02",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "power against the paraxial closed form",
+   "case": "angular spectrum, twice the window",
+   "value": 0.3934689767896501,
+   "reference": 0.3934693402873666,
+   "error": 9.238272954403826e-07,
+   "status": "ok",
+   "estimate": 1.2231357678052526e-07,
+   "id": "S02",
+   "limit": null,
+   "passed": null
+  },
+  {
+   "quantity": "power against a reference of the same theory",
+   "case": "angular spectrum, twice the window",
+   "value": 0.3934689767896501,
+   "reference": 0.39346897678940446,
+   "error": 6.24389429049188e-13,
+   "status": "ok",
+   "estimate": 1.2231357678052526e-07,
+   "id": "S02",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "power against the paraxial closed form",
+   "case": "fresnel, grid of A06",
+   "value": 0.3934693402872836,
+   "reference": 0.3934693402873666,
+   "error": 2.1094237467877974e-13,
+   "status": "ok",
+   "estimate": 1.223130941630989e-07,
+   "id": "S02",
+   "limit": null,
+   "passed": null
+  },
+  {
+   "quantity": "power against a reference of the same theory",
+   "case": "fresnel, grid of A06",
+   "value": 0.3934693402872836,
+   "reference": 0.3934693402873666,
+   "error": 2.1094237467877974e-13,
+   "status": "ok",
+   "estimate": 1.223130941630989e-07,
+   "id": "S02",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "power against the paraxial closed form",
+   "case": "fresnel, half the step",
+   "value": 0.3934693402873667,
+   "reference": 0.3934693402873666,
+   "error": 2.220446049250313e-16,
+   "status": "ok",
+   "estimate": 7.719685213620418e-09,
+   "id": "S02",
+   "limit": null,
+   "passed": null
+  },
+  {
+   "quantity": "power against a reference of the same theory",
+   "case": "fresnel, half the step",
+   "value": 0.3934693402873667,
+   "reference": 0.3934693402873666,
+   "error": 2.220446049250313e-16,
+   "status": "ok",
+   "estimate": 7.719685213620418e-09,
+   "id": "S02",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "power against the paraxial closed form",
+   "case": "fresnel, twice the window",
+   "value": 0.3934693402872836,
+   "reference": 0.3934693402873666,
+   "error": 2.1094237467877974e-13,
+   "status": "ok",
+   "estimate": 1.2231309416735176e-07,
+   "id": "S02",
+   "limit": null,
+   "passed": null
+  },
+  {
+   "quantity": "power against a reference of the same theory",
+   "case": "fresnel, twice the window",
+   "value": 0.3934693402872836,
+   "reference": 0.3934693402873666,
+   "error": 2.1094237467877974e-13,
+   "status": "ok",
+   "estimate": 1.2231309416735176e-07,
+   "id": "S02",
+   "limit": 1e-09,
+   "passed": true
+  },
+  {
+   "quantity": "power called converged",
+   "case": "diverging beam of A06, angular spectrum",
+   "value": 0.3934689767888002,
+   "reference": 0.39346897678940446,
+   "error": 1.5356604876615165e-12,
+   "status": "converged",
+   "changes": {
+    "integration": 2.1204533323440247e-13,
+    "sampling": 1.4108139270419326e-16,
+    "window": 2.1599561223011987e-12
+   },
+   "reasons": [],
+   "id": "S03",
+   "limit": 1e-06,
+   "passed": true
+  },
+  {
+   "quantity": "power called converged",
+   "case": "diverging beam of A06, fresnel",
+   "value": 0.3934693402872836,
+   "reference": 0.3934693402873666,
+   "error": 2.1094237467877974e-13,
+   "status": "converged",
+   "changes": {
+    "integration": 2.113397310288771e-13,
+    "sampling": 1.4108126236907683e-16,
+    "window": 0.0
+   },
+   "reasons": [],
+   "id": "S03",
+   "limit": 1e-06,
+   "passed": true
+  },
+  {
+   "quantity": "field called ok for propagation",
+   "case": "diverging beam of A06, fresnel",
+   "value": 6.693389049969338e-16,
+   "reference": 0.0,
+   "error": 6.693389049969338e-16,
+   "status": "ok",
+   "changes": {
+    "sampling": 2.9940555517904345e-16,
+    "window": 2.986520991126241e-16
+   },
+   "id": "S03",
+   "limit": 0.001,
+   "passed": true
+  },
+  {
+   "quantity": "power called converged",
+   "case": "collimated beam, angular spectrum",
+   "value": 0.3934693328078428,
+   "reference": 0.3934693328272061,
+   "error": 4.9211634767232226e-11,
+   "status": "converged",
+   "changes": {
+    "integration": 4.605372167562032e-11,
+    "sampling": 1.4108126505088418e-16,
+    "window": 7.307868448370749e-12
+   },
+   "reasons": [],
+   "id": "S03",
+   "limit": 1e-06,
+   "passed": true
+  },
+  {
+   "quantity": "power called converged",
+   "case": "collimated beam, fresnel",
+   "value": 0.393469340269173,
+   "reference": 0.3934693402873666,
+   "error": 4.6238790574193445e-11,
+   "status": "converged",
+   "changes": {
+    "integration": 4.605456728988124e-11,
+    "sampling": 0.0,
+    "window": 1.5518938861312756e-15
+   },
+   "reasons": [],
+   "id": "S03",
+   "limit": 1e-06,
+   "passed": true
+  },
+  {
+   "quantity": "field called ok for propagation",
+   "case": "collimated beam, fresnel",
+   "value": 1.1321990312066619e-12,
+   "reference": 0.0,
+   "error": 1.1321990312066619e-12,
+   "status": "ok",
+   "changes": {
+    "sampling": 2.54065990015882e-13,
+    "window": 1.1321991705270654e-12
+   },
+   "id": "S03",
+   "limit": 0.001,
+   "passed": true
+  },
+  {
+   "quantity": "power called converged",
+   "case": "small waist, angular spectrum",
+   "value": 0.3934646631934716,
+   "reference": 0.39346466365197197,
+   "error": 1.165289753579657e-09,
+   "status": "converged",
+   "changes": {
+    "integration": 1.1600293564092326e-09,
+    "sampling": 0.0,
+    "window": 4.664201976386868e-13
+   },
+   "reasons": [],
+   "id": "S03",
+   "limit": 1e-06,
+   "passed": true
+  },
+  {
+   "quantity": "power called converged",
+   "case": "small waist, fresnel",
+   "value": 0.3934693398291755,
+   "reference": 0.3934693402873666,
+   "error": 1.164489948912717e-09,
+   "status": "converged",
+   "changes": {
+    "integration": 1.1599749373120048e-09,
+    "sampling": 4.2324378760000435e-16,
+    "window": 4.2324378760000435e-16
+   },
+   "reasons": [],
+   "id": "S03",
+   "limit": 1e-06,
+   "passed": true
+  },
+  {
+   "quantity": "field called ok for propagation",
+   "case": "small waist, fresnel",
+   "value": 8.552688110075918e-16,
+   "reference": 0.0,
+   "error": 8.552688110075918e-16,
+   "status": "ok",
+   "changes": {
+    "sampling": 4.1079661666356857e-16,
+    "window": 3.8922207263479273e-16
+   },
+   "id": "S03",
+   "limit": 0.001,
+   "passed": true
+  },
+  {
+   "quantity": "power called converged",
+   "case": "step too coarse for the waist, angular spectrum",
+   "value": 0.3845744438283157,
+   "reference": 0.39346466365197197,
+   "error": 0.022594709626885034,
+   "status": "unresolved",
+   "changes": {
+    "integration": 0.00023076628614319302,
+    "sampling": 0.022883655355046172,
+    "window": 1.9630493567017464e-05
+   },
+   "reasons": [
+    "used: the integration is caution",
+    "used: the field is unreliable",
+    "twice the window: the integration is caution",
+    "twice the window: the field is unreliable",
+    "integration: relative change 0.00023 of the power exceeds 1e-06",
+    "sampling: relative change 0.023 of the power exceeds 1e-06",
+    "window: relative change 2e-05 of the power exceeds 1e-06",
+    "both: relative change 0.023 of the power exceeds 1e-06"
+   ],
+   "id": "S03",
+   "limit": 1e-06,
+   "passed": true
+  },
+  {
+   "quantity": "power called converged",
+   "case": "step too coarse for the waist, fresnel",
+   "value": 0.3845777375732423,
+   "reference": 0.3934693402873666,
+   "error": 0.0225979556822149,
+   "status": "unresolved",
+   "changes": {
+    "integration": 0.00023078181147254421,
+    "sampling": 0.022887033324896684,
+    "window": 1.9631847094400832e-05
+   },
+   "reasons": [
+    "used: the integration is caution",
+    "used: the field is unreliable",
+    "twice the window: the integration is caution",
+    "twice the window: the field is unreliable",
+    "integration: relative change 0.00023 of the power exceeds 1e-06",
+    "sampling: relative change 0.023 of the power exceeds 1e-06",
+    "window: relative change 2e-05 of the power exceeds 1e-06",
+    "both: relative change 0.023 of the power exceeds 1e-06"
+   ],
+   "id": "S03",
+   "limit": 1e-06,
+   "passed": true
+  },
+  {
+   "quantity": "field called ok for propagation",
+   "case": "step too coarse for the waist, fresnel",
+   "value": 0.07909153330677807,
+   "reference": 0.0,
+   "error": 0.07909153330677807,
+   "status": "unreliable",
+   "changes": {
+    "sampling": 0.07908947489601084,
+    "window": 0.0002849439584890636
+   },
+   "id": "S03",
+   "limit": 0.001,
+   "passed": true
+  },
+  {
+   "quantity": "power called converged",
+   "case": "step slightly coarse, angular spectrum",
+   "value": 0.39346547236215684,
+   "reference": 0.3934688004608457,
+   "error": 8.458354728402284e-06,
+   "status": "unresolved",
+   "changes": {
+    "integration": 8.41386829584341e-06,
+    "sampling": 4.535343434882988e-09,
+    "window": 8.635640744374107e-11
+   },
+   "reasons": [
+    "integration: relative change 8.4e-06 of the power exceeds 1e-06",
+    "both: relative change 8.4e-06 of the power exceeds 1e-06"
+   ],
+   "id": "S03",
+   "limit": 1e-06,
+   "passed": true
+  },
+  {
+   "quantity": "power called converged",
+   "case": "step slightly coarse, fresnel",
+   "value": 0.39346601218443095,
+   "reference": 0.3934693402873666,
+   "error": 8.458353916940275e-06,
+   "status": "unresolved",
+   "changes": {
+    "integration": 8.4138619882893e-06,
+    "sampling": 4.5391014335431146e-09,
+    "window": 8.48955212193643e-11
+   },
+   "reasons": [
+    "integration: relative change 8.4e-06 of the power exceeds 1e-06",
+    "both: relative change 8.4e-06 of the power exceeds 1e-06"
+   ],
+   "id": "S03",
+   "limit": 1e-06,
+   "passed": true
+  },
+  {
+   "quantity": "field called ok for propagation",
+   "case": "step slightly coarse, fresnel",
+   "value": 1.115576214762865e-07,
+   "reference": 0.0,
+   "error": 1.115576214762865e-07,
+   "status": "caution",
+   "changes": {
+    "sampling": 1.1155762149856052e-07,
+    "window": 4.031982817255302e-09
+   },
+   "id": "S03",
+   "limit": 0.001,
+   "passed": true
+  },
+  {
+   "quantity": "power called converged",
+   "case": "window too small, angular spectrum",
+   "value": 0.39289205657769344,
+   "reference": 0.393469009579361,
+   "error": 0.0014663238720740157,
+   "status": "unresolved",
+   "changes": {
+    "integration": 4.345196720202929e-10,
+    "sampling": 2.8257711145799474e-16,
+    "window": 0.0014685274331213013
+   },
+   "reasons": [
+    "used: the field is unreliable",
+    "half the step: the field is unreliable",
+    "window: relative change 0.0015 of the power exceeds 1e-06",
+    "both: relative change 0.0015 of the power exceeds 1e-06"
+   ],
+   "id": "S03",
+   "limit": 1e-06,
+   "passed": true
+  },
+  {
+   "quantity": "power called converged",
+   "case": "window too small, fresnel",
+   "value": 0.39289242136046776,
+   "reference": 0.3934693402873666,
+   "error": 0.0014662360388167928,
+   "status": "unresolved",
+   "changes": {
+    "integration": 4.345277458939793e-10,
+    "sampling": 0.0,
+    "window": 0.0014684393926548535
+   },
+   "reasons": [
+    "used: the field is unreliable",
+    "half the step: the field is unreliable",
+    "window: relative change 0.0015 of the power exceeds 1e-06",
+    "both: relative change 0.0015 of the power exceeds 1e-06"
+   ],
+   "id": "S03",
+   "limit": 1e-06,
+   "passed": true
+  },
+  {
+   "quantity": "field called ok for propagation",
+   "case": "window too small, fresnel",
+   "value": 0.025086222512383145,
+   "reference": 0.0,
+   "error": 0.025086222512383145,
+   "status": "unreliable",
+   "changes": {
+    "sampling": 2.5266687352038295e-16,
+    "window": 0.025086143324011562
+   },
+   "id": "S03",
+   "limit": 0.001,
+   "passed": true
+  },
+  {
+   "quantity": "power called converged",
+   "case": "window slightly small, angular spectrum",
+   "value": 0.39346897672731157,
+   "reference": 0.39346897678940446,
+   "error": 1.5780887707705915e-10,
+   "status": "converged",
+   "changes": {
+    "integration": 3.498818539610764e-14,
+    "sampling": 0.0,
+    "window": 1.5415187835536306e-10
+   },
+   "reasons": [],
+   "id": "S03",
+   "limit": 1e-06,
+   "passed": true
+  },
+  {
+   "quantity": "power called converged",
+   "case": "window slightly small, fresnel",
+   "value": 0.39346934022253516,
+   "reference": 0.3934693402873666,
+   "error": 1.6476864317382933e-10,
+   "status": "converged",
+   "changes": {
+    "integration": 3.428274676132716e-14,
+    "sampling": 0.0,
+    "window": 1.6473127873216246e-10
+   },
+   "reasons": [],
+   "id": "S03",
+   "limit": 1e-06,
+   "passed": true
+  },
+  {
+   "quantity": "field called ok for propagation",
+   "case": "window slightly small, fresnel",
+   "value": 9.01024145612904e-09,
+   "reference": 0.0,
+   "error": 9.01024145612904e-09,
+   "status": "ok",
+   "changes": {
+    "sampling": 2.2853528974789166e-16,
+    "window": 9.010241516457935e-09
+   },
+   "id": "S03",
+   "limit": 0.001,
+   "passed": true
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "note": "Limits of the extended benchmark. Written before its first run. Reasons: 1e-3 for sampled fields and focal profiles as in limits.json; 1e-2 near sharp edges as in limits.json; 1e-9 where the sampled and the exact solution are the same finite sum; 1e-10 for matrix algebra.",
+ "field of a higher mode": 1e-3,
+ "power of a higher mode": 1e-6,
+ "self-image of a grating": 1e-9,
+ "field of a steep or decaying grating order": 1e-9,
+ "axis intensity behind a disc": 1e-2,
+ "disc plus hole equals free beam": 1e-12,
+ "focal profile (absolute, axis = 1)": 1e-3,
+ "field after 4f imaging": 1e-2,
+ "radius behind a random system": 1e-10,
+ "curvature behind a random system (relative to 1 / Rayleigh range)": 1e-10
+}

@@ -1,0 +1,17 @@
+{
+  "core_version": "0.9.0",
+  "engine": "gaussian_beam",
+  "engine_source_sha256": "21be75075a351e4b30799530b9f53607ef0804c16187ad89b10bd7c3e76fe321",
+  "files": {
+    "inputs.json": "76965827d06dde42d58bfc7146d53704e70c88d11f410e19afd59a9c3b6d8076",
+    "outputs.json": "67b6c207a05356a421acd8471f8c14cced1b63346274ebd340bcdc4cc1013ef5"
+  },
+  "inputs_digest": "6c3f531d7bdda29286491a5257040acd73ad3f29ea1efa32bdfe7c23581b7feb",
+  "origin": "public-core",
+  "outputs_digest": "103eb44e554a2f890e5638e57fb05b32cc4da4fc25a447479599c6d9ff351aa2",
+  "package": "beampropagationlab",
+  "package_version": "0.1.1rc4",
+  "platform": "Windows",
+  "python": "3.12.4",
+  "schema": "opticalagent.run/1"
+}

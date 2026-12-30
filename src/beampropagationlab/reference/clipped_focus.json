@@ -1,0 +1,5 @@
+{
+ "engine": "clipped_focus",
+ "description": "aperture radius equal to the beam radius",
+ "inputs": {"wavelength_nm": 633, "beam_radius_mm": 1.0, "aperture_radius_mm": 1.0, "focal_length_mm": 150}
+}

@@ -1,0 +1,166 @@
+{
+  "axis_intensity_W_per_mm2_for_1_W": 278.47165273798333,
+  "field": {
+    "checks": [
+      {
+        "caution": 0.125,
+        "code": "RESOLUTION",
+        "level": "ok",
+        "message": "1 / (samples across the 1/e^2 diameter)",
+        "step": "Gaussian source",
+        "unreliable": 0.25,
+        "value": 0.00439453125
+      },
+      {
+        "caution": 0.0001,
+        "code": "WINDOW",
+        "level": "ok",
+        "message": "share of the beam outside the window",
+        "step": "Gaussian source",
+        "unreliable": 0.01,
+        "value": 1.359805384937296e-05
+      },
+      {
+        "caution": 0.0001,
+        "code": "PHASE_SAMPLING",
+        "level": "ok",
+        "message": "share of the power where the phase changes too fast for the sample distance",
+        "step": "Gaussian source",
+        "unreliable": 0.01,
+        "value": 0.0
+      },
+      {
+        "caution": 0.125,
+        "code": "RESOLUTION",
+        "level": "ok",
+        "message": "1 / (samples across the aperture)",
+        "step": "circular aperture",
+        "unreliable": 0.25,
+        "value": 0.00439453125
+      },
+      {
+        "caution": 0.001,
+        "code": "RIM_POWER",
+        "level": "ok",
+        "message": "power missing in the partly covered cells of the rim",
+        "step": "circular aperture",
+        "unreliable": 0.02,
+        "value": 0.0008948710569087748
+      },
+      {
+        "caution": 0.001,
+        "code": "ALIASING",
+        "level": "ok",
+        "message": "share of the power where the integrand changes too fast for the sample distance",
+        "step": "lens f = 150 mm to its focal plane",
+        "unreliable": 0.01,
+        "value": 0.0
+      },
+      {
+        "caution": 0.1,
+        "code": "PARAXIAL",
+        "level": "ok",
+        "message": "relative field difference between the paraxial and the exact transfer function",
+        "step": "lens f = 150 mm to its focal plane",
+        "unreliable": 0.5,
+        "value": 0.004110585029816657
+      },
+      {
+        "caution": 1.000000001,
+        "code": "REPLICA",
+        "level": "ok",
+        "message": "output width / period of the sampled sum",
+        "step": "lens f = 150 mm to its focal plane",
+        "unreliable": 1.000000001,
+        "value": 0.03357174580844668
+      },
+      {
+        "caution": 0.5,
+        "code": "OUTPUT_RESOLUTION",
+        "level": "ok",
+        "message": "output sample distance / (wavelength x distance / used input width)",
+        "step": "lens f = 150 mm to its focal plane",
+        "unreliable": 1.0,
+        "value": 0.0372462652501672
+      },
+      {
+        "caution": 0.01,
+        "code": "WINDOW",
+        "level": "caution",
+        "message": "share of the power outside the output grid",
+        "step": "lens f = 150 mm to its focal plane",
+        "unreliable": 1.0,
+        "value": 0.013984192468889711
+      },
+      {
+        "caution": 0.001,
+        "code": "POWER",
+        "level": "ok",
+        "message": "power gained, which free space cannot do",
+        "step": "lens f = 150 mm to its focal plane",
+        "unreliable": 0.01,
+        "value": 0.0
+      },
+      {
+        "caution": 0.125,
+        "code": "RESOLUTION",
+        "level": "ok",
+        "message": "1 / (samples across the effective diameter of the result)",
+        "step": "lens f = 150 mm to its focal plane",
+        "unreliable": 0.25,
+        "value": 0.020724325073734985
+      }
+    ],
+    "grid": {
+      "dx_mm": 0.0018043894742179655,
+      "dy_mm": 0.0018043894742179655,
+      "nx": 201,
+      "ny": 201,
+      "width_x_mm": 0.3626822843178111,
+      "width_y_mm": 0.3626822843178111
+    },
+    "power_steps": [
+      {
+        "power_after_w": 0.9999864019461506,
+        "power_before_w": 1.0,
+        "reason": "power outside the window",
+        "step": "Gaussian source"
+      },
+      {
+        "covered_area_power_w": 0.864656677718697,
+        "power_after_w": 0.8638829214836437,
+        "power_before_w": 0.9999864019461506,
+        "reason": "blocked by the aperture",
+        "step": "circular aperture"
+      },
+      {
+        "power_after_w": 0.8518022164390296,
+        "power_before_w": 0.8638829214836437,
+        "reason": "outside the output grid",
+        "step": "lens f = 150 mm to its focal plane"
+      }
+    ],
+    "power_w": 0.8518022164390296,
+    "refractive_index": 1.0,
+    "status": "caution",
+    "wavelength_vacuum_nm": 633.0,
+    "z_mm": 150.0
+  },
+  "focal_plane_radius_first_order_mm": 0.030223523693150928,
+  "focal_plane_radius_sampled_mm": 0.04341624182420777,
+  "power_behind_the_aperture": {
+    "integral_in_front_of_the_aperture": {
+      "field_status": "ok",
+      "integration_error_estimate_w": 4.333607491834632e-09,
+      "integration_status": "ok",
+      "method": "quadrature",
+      "points": 103968,
+      "power_w": 0.8646647167633869,
+      "scope_of_the_estimate": "integration over the circle only; not included: errors that the field already has from its sampling, its window or the propagation, and the difference between the paraxial and the exact theory.  An estimate, not a bound"
+    },
+    "note": "for 1 W in the beam; the masked samples are the field that is propagated, the integral does not correct them",
+    "relative_error_of_the_masked_samples": -0.0009041600340419231,
+    "sum_of_the_masked_samples_w": 0.8638829214836437
+  },
+  "transmitted_share_formula": 0.8646647167633873
+}

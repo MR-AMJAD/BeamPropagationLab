@@ -1,0 +1,10 @@
+{
+  "engine": "gaussian_beam",
+  "inputs": {
+    "m2": 1.0,
+    "n_medium": 1.0,
+    "waist_radius_mm": 0.5,
+    "wavelength_nm": 633,
+    "z_mm": 1000
+  }
+}

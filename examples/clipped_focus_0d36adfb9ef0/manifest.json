@@ -1,0 +1,17 @@
+{
+  "core_version": "0.9.0",
+  "engine": "clipped_focus",
+  "engine_source_sha256": "21be75075a351e4b30799530b9f53607ef0804c16187ad89b10bd7c3e76fe321",
+  "files": {
+    "inputs.json": "d4816ae44a4fe97e06ceaf74468e0887c3a12eed367dd7217c1b0dc178620050",
+    "outputs.json": "0b50549c719a17c8f0ba39c8d53b41cd4691527656d42850299938a4928391da"
+  },
+  "inputs_digest": "7d35c19b8ddc99b4c6c103eb18ea611a3bfaa2837d5836a0b81e018cf59c2c95",
+  "origin": "public-core",
+  "outputs_digest": "9747e7f578e78207cf7a03ad7b79741a44bd32807fb4a0c715f6cb90064c8a0a",
+  "package": "beampropagationlab",
+  "package_version": "0.1.1rc4",
+  "platform": "Windows",
+  "python": "3.12.4",
+  "schema": "opticalagent.run/1"
+}

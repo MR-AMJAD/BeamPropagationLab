@@ -1,0 +1,5 @@
+{
+ "engine": "gaussian_beam",
+ "description": "red beam one metre behind its waist",
+ "inputs": {"waist_radius_mm": 0.5, "wavelength_nm": 633, "z_mm": 1000}
+}

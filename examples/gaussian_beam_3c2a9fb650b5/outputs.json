@@ -1,0 +1,15 @@
+{
+  "divergence_full_angle_mrad": 0.805960631817358,
+  "divergence_half_angle_mrad": 0.402980315908679,
+  "gouy_phase_rad": 0.6783649207369261,
+  "m2": 1.0,
+  "notes": [],
+  "radius_mm": 0.6421784292623498,
+  "rayleigh_range_mm": 1240.7553924130304,
+  "refractive_index": 1.0,
+  "waist_diameter_mm": 1.0,
+  "waist_position_mm": 0.0,
+  "waist_radius_mm": 0.5,
+  "wavefront_radius_mm": 2539.4739438020133,
+  "wavelength_vacuum_nm": 633.0
+}

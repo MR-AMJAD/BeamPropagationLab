@@ -1,0 +1,17 @@
+{
+  "core_version": "0.9.0",
+  "engine": "telescope",
+  "engine_source_sha256": "21be75075a351e4b30799530b9f53607ef0804c16187ad89b10bd7c3e76fe321",
+  "files": {
+    "inputs.json": "3aae3f7d6c83e1ad8e482b6c5dc0117de2a453678b05c1cd0536d6efcdc82981",
+    "outputs.json": "0c43dbe9ff2cb37f70ef1641b55c64f15d6265a77ad5422e6ed67ffc05739f7b"
+  },
+  "inputs_digest": "7bc5ce92fdd22dd575b98ce7ce7d733b50598e7db48243a4f31afd4392deb287",
+  "origin": "public-core",
+  "outputs_digest": "39d675186891c39b6293e8d714be2dd9e88085902c1b10cf732050de943c3422",
+  "package": "beampropagationlab",
+  "package_version": "0.1.1rc4",
+  "platform": "Windows",
+  "python": "3.12.4",
+  "schema": "opticalagent.run/1"
+}

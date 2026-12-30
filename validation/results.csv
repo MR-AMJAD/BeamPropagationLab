@@ -1,0 +1,119 @@
+id,title,quantity,case,value,reference,error,limit,passed,status
+V01,Free-space Gaussian beam,radius,"angular spectrum, z = 0.5 z_R",0.11180344426558486,0.1118033988749895,4.059858271787675e-07,0.0001,True,ok
+V01,Free-space Gaussian beam,field,"angular spectrum, z = 0.5 z_R",0.0,0.0,6.215349066468478e-07,0.001,True,ok
+V01,Free-space Gaussian beam,axis phase (rad),"angular spectrum, z = 0.5 z_R",-0.46364809617870606,-0.4636476090008061,4.871778999659959e-07,0.0001,True,ok
+V01,Free-space Gaussian beam,radius,"Fresnel transfer, z = 0.5 z_R",0.11180339887498948,0.1118033988749895,1.1102230246251565e-16,0.0001,True,ok
+V01,Free-space Gaussian beam,field,"Fresnel transfer, z = 0.5 z_R",0.0,0.0,3.749775742636425e-16,0.001,True,ok
+V01,Free-space Gaussian beam,axis phase (rad),"Fresnel transfer, z = 0.5 z_R",-0.46364760900080626,-0.4636476090008061,1.6653345369377348e-16,0.0001,True,ok
+V01,Free-space Gaussian beam,radius,"Fresnel integral, z = 0.5 z_R",0.11180339887498948,0.1118033988749895,1.1102230246251565e-16,0.0001,True,ok
+V01,Free-space Gaussian beam,field,"Fresnel integral, z = 0.5 z_R",0.0,0.0,1.3885611128122513e-15,0.001,True,ok
+V01,Free-space Gaussian beam,axis phase (rad),"Fresnel integral, z = 0.5 z_R",-0.46364760900080604,-0.4636476090008061,5.551115123125783e-17,0.0001,True,ok
+V01,Free-space Gaussian beam,radius,"angular spectrum, z = 1 z_R",0.14142149977493154,0.14142135623730953,1.0149642588608287e-06,0.0001,True,ok
+V01,Free-space Gaussian beam,field,"angular spectrum, z = 1 z_R",0.0,0.0,1.2430698132561511e-06,0.001,True,ok
+V01,Free-space Gaussian beam,axis phase (rad),"angular spectrum, z = 1 z_R",-0.7853981633926828,-0.7853981633974483,4.765521310901022e-12,0.0001,True,ok
+V01,Free-space Gaussian beam,radius,"Fresnel transfer, z = 1 z_R",0.1414213562373095,0.14142135623730953,2.220446049250313e-16,0.0001,True,ok
+V01,Free-space Gaussian beam,field,"Fresnel transfer, z = 1 z_R",0.0,0.0,3.8871937400012486e-16,0.001,True,ok
+V01,Free-space Gaussian beam,axis phase (rad),"Fresnel transfer, z = 1 z_R",-0.7853981633974484,-0.7853981633974483,1.1102230246251565e-16,0.0001,True,ok
+V01,Free-space Gaussian beam,radius,"Fresnel integral, z = 1 z_R",0.1414213562373095,0.14142135623730953,2.220446049250313e-16,0.0001,True,ok
+V01,Free-space Gaussian beam,field,"Fresnel integral, z = 1 z_R",0.0,0.0,9.81043025656098e-16,0.001,True,ok
+V01,Free-space Gaussian beam,axis phase (rad),"Fresnel integral, z = 1 z_R",-0.7853981633974483,-0.7853981633974483,0.0,0.0001,True,ok
+V01,Free-space Gaussian beam,radius,"angular spectrum, z = 3 z_R",0.3162283437443877,0.316227766016838,1.8269349240096489e-06,0.0001,True,ok
+V01,Free-space Gaussian beam,field,"angular spectrum, z = 3 z_R",0.0,0.0,3.7292094395247147e-06,0.001,True,ok
+V01,Free-space Gaussian beam,axis phase (rad),"angular spectrum, z = 3 z_R",-1.2490452852045781,-1.2490457723982544,4.87193676290687e-07,0.0001,True,ok
+V01,Free-space Gaussian beam,radius,"Fresnel transfer, z = 3 z_R",0.316227766016838,0.316227766016838,0.0,0.0001,True,ok
+V01,Free-space Gaussian beam,field,"Fresnel transfer, z = 3 z_R",0.0,0.0,4.716235634949005e-16,0.001,True,ok
+V01,Free-space Gaussian beam,axis phase (rad),"Fresnel transfer, z = 3 z_R",-1.2490457723982544,-1.2490457723982544,0.0,0.0001,True,ok
+V01,Free-space Gaussian beam,radius,"Fresnel integral, z = 3 z_R",0.31622776601683805,0.316227766016838,2.220446049250313e-16,0.0001,True,ok
+V01,Free-space Gaussian beam,field,"Fresnel integral, z = 3 z_R",0.0,0.0,8.583433082621642e-16,0.001,True,ok
+V01,Free-space Gaussian beam,axis phase (rad),"Fresnel integral, z = 3 z_R",-1.2490457723982544,-1.2490457723982544,0.0,0.0001,True,ok
+V02,Gaussian beam focused by a thin lens,waist radius,"first order, w0 0.5, s 80, f 120 mm",0.04833252804521129,0.04833252804521129,0.0,0.001,True,
+V02,Gaussian beam focused by a thin lens,waist position / Rayleigh range,"first order, w0 0.5, s 80, f 120 mm",119.62623467724141,119.62623467724141,0.0,0.01,True,
+V02,Gaussian beam focused by a thin lens,waist radius,"sampled, w0 0.5, s 80, f 120 mm",0.04833252804521563,0.04833252804521129,8.970602038971265e-14,0.001,True,ok
+V02,Gaussian beam focused by a thin lens,waist position / Rayleigh range,"sampled, w0 0.5, s 80, f 120 mm",119.62623467724106,119.62623467724141,3.0136353907540414e-14,0.01,True,ok
+V02,Gaussian beam focused by a thin lens,waist radius,"first order, w0 0.2, s 300, f 150 mm",0.12056992295018756,0.12056992295018756,0.0,0.001,True,
+V02,Gaussian beam focused by a thin lens,waist position / Rayleigh range,"first order, w0 0.2, s 300, f 150 mm",204.51414870080308,204.5141487008031,3.939363581940203e-16,0.01,True,
+V02,Gaussian beam focused by a thin lens,waist radius,"sampled, w0 0.2, s 300, f 150 mm",0.12056992295019642,0.12056992295018756,7.349676423018536e-14,0.001,True,ok
+V02,Gaussian beam focused by a thin lens,waist position / Rayleigh range,"sampled, w0 0.2, s 300, f 150 mm",204.51414870079594,204.5141487008031,9.911907759741608e-14,0.01,True,ok
+V02,Gaussian beam focused by a thin lens,waist radius,"first order, w0 1, s 0, f 200 mm",0.040265350770618324,0.040265350770618324,0.0,0.001,True,
+V02,Gaussian beam focused by a thin lens,waist position / Rayleigh range,"first order, w0 1, s 0, f 200 mm",199.6757403054638,199.67574030546382,3.5321656184594698e-15,0.01,True,
+V02,Gaussian beam focused by a thin lens,waist radius,"sampled, w0 1, s 0, f 200 mm",0.040265350770621974,0.040265350770618324,9.059419880941277e-14,0.001,True,ok
+V02,Gaussian beam focused by a thin lens,waist position / Rayleigh range,"sampled, w0 1, s 0, f 200 mm",199.6757403054637,199.67574030546382,1.4379911469181427e-14,0.01,True,ok
+V03,Gaussian beam through a 4x telescope,output radius,first order,2.0,2.0,0.0,0.001,True,
+V03,Gaussian beam through a 4x telescope,output radius,sampled,1.9999998110776678,2.0,9.446116611133704e-08,0.001,True,ok
+V03,Gaussian beam through a 4x telescope,field,sampled,0.0,0.0,4.025202318234017e-05,0.01,True,ok
+V04,"Circular aperture, Airy pattern","profile (absolute, axis = 1)",x cut,1.000007771564542,1.0,7.771564541902976e-06,0.001,True,caution
+V04,"Circular aperture, Airy pattern","profile (absolute, axis = 1)",points in all directions,0.0,0.0,1.0321316734496905e-06,0.001,True,caution
+V04,"Circular aperture, Airy pattern",axis intensity,,9852.70981070802,9852.633240332885,7.771564541902976e-06,0.001,True,caution
+V04,"Circular aperture, Airy pattern",first dark ring,,0.038602554005192136,0.03860255205858486,5.04269064283136e-08,0.001,True,
+V04,"Circular aperture, Airy pattern",encircled energy (absolute),v = 2.000,0.6170815548024815,0.6172614151333278,0.00017986033084627095,0.003,True,caution
+V04,"Circular aperture, Airy pattern",encircled energy (absolute),v = 3.832,0.8377829877702049,0.8377848691733142,1.8814031093050687e-06,0.003,True,caution
+V04,"Circular aperture, Airy pattern",encircled energy (absolute),v = 7.016,0.9099246191758324,0.9099305350856732,5.915909840781275e-06,0.003,True,caution
+V05,"Rectangular aperture, sinc-squared pattern","profile (absolute, axis = 1)","x cut, lens focus",1.0,1.0,2.9620358119264445e-05,0.001,True,caution
+V05,"Rectangular aperture, sinc-squared pattern","profile (absolute, axis = 1)","y cut, lens focus",1.0,1.0,5.4415586346667766e-05,0.001,True,caution
+V05,"Rectangular aperture, sinc-squared pattern","profile (absolute, axis = 1)",far field at 40 m,1.0,1.0,2.9627665714127005e-05,0.001,True,caution
+V06,Clipping by a circular aperture,transmitted power,a = 0.5 w,0.3914037755455422,0.3934693402873666,0.005249620568443358,0.002,False,caution
+V06,Clipping by a circular aperture,transmitted power from open areas,a = 0.5 w,0.39347005662315127,0.3934693402873666,1.820563158005939e-06,0.0005,True,caution
+V06,Clipping by a circular aperture,transmitted power,a = 1 w,0.8637416106092694,0.8646647167633873,0.0010675885533681928,0.002,True,caution
+V06,Clipping by a circular aperture,transmitted power from open areas,a = 1 w,0.8646562451474522,0.8646647167633873,9.797573291558948e-06,0.0005,True,caution
+V06,Clipping by a circular aperture,transmitted power,a = 1.5 w,0.9887771365293914,0.9888910034617577,0.0001151460898802803,0.002,True,ok
+V06,Clipping by a circular aperture,transmitted power from open areas,a = 1.5 w,0.9888897389571272,0.9888910034617577,1.2787098134792174e-06,0.0005,True,ok
+V06,Clipping by a circular aperture,elliptic estimate,first order,0.9019110200300144,0.901911020030033,2.0539125955565396e-14,1e-06,True,
+V07,Power conservation,power change,angular spectrum,0.25,0.25,0.0,1e-12,True,ok
+V07,Power conservation,power change,Fresnel transfer,0.25000000000000006,0.25,2.220446049250313e-16,1e-12,True,ok
+V07,Power conservation,power change,lens,0.25,0.25,0.0,1e-12,True,ok
+V07,Power conservation,power change,phase mask,0.25,0.25,0.0,1e-12,True,ok
+V08,Forward and backward propagation,field after the round trip,angular spectrum,0.0,0.0,1.0746250116158843e-11,1e-10,True,ok
+V08,Forward and backward propagation,field after the round trip,Fresnel transfer,0.0,0.0,3.3295840493890004e-16,1e-10,True,ok
+V09,Fresnel against angular spectrum,field difference of the methods,z = 100 mm,0.0,0.0,3.2111519804060715e-08,0.001,True,ok
+V09,Fresnel against angular spectrum,field difference of the methods,z = 500 mm,0.0,0.0,1.605575989765466e-07,0.001,True,ok
+V09,Fresnel against angular spectrum,field difference of the methods,z = 1000 mm,0.0,0.0,3.211146296440758e-07,0.001,True,ok
+V10,Grid refinement,"axis intensity, coarser grid (no limit)",N = 128,1.273972064012618,1.3121136363507322,0.029068802641358138,,,caution
+V10,Grid refinement,"axis intensity, coarser grid (no limit)",N = 256,1.2949407438073242,1.3121136363507322,0.013087961337837739,,,caution
+V10,Grid refinement,"axis intensity, coarser grid (no limit)",N = 512,1.3100176231876102,1.3121136363507322,0.0015974326499277325,,,caution
+V10,Grid refinement,"axis intensity, coarser grid (no limit)",N = 1024,1.3131978549932395,1.3121136363507322,0.0008263145908022906,,,caution
+V10,Grid refinement,axis intensity at the finest grid,N = 2048,1.3139832035211818,1.3121136363507322,0.001424851566705243,0.005,True,caution
+V10,Grid refinement,observed order,slope over five grids,1.2686581653323827,1.0,1.2686581653323827,1.0,True,
+V11,Deliberately bad settings and their correction,bad setting,"fast lens on a coarse grid, radius halfway to the focus",1.0316073957788066,0.5000253732835418,1.0631100958027355,0.05,True,unreliable
+V11,Deliberately bad settings and their correction,corrected setting,"fast lens on a coarse grid, radius halfway to the focus",0.4999253383419866,0.5000253732835418,0.00020005973076586692,0.001,True,ok
+V11,Deliberately bad settings and their correction,bad setting,"window too small (wraparound), axis intensity",0.4635114016962503,0.4348382206191243,0.06593988227690994,0.05,True,unreliable
+V11,Deliberately bad settings and their correction,corrected setting,"window too small (wraparound), axis intensity",0.43483819654699324,0.4348382206191243,5.535882063867348e-08,0.001,True,ok
+V11,Deliberately bad settings and their correction,bad setting,"output wider than the period of the sum, power",2.0365909300095044,1.0,1.0365909300095044,0.05,True,unreliable
+V11,Deliberately bad settings and their correction,corrected setting,"output wider than the period of the sum, power",1.0000000000000004,1.0,4.440892098500626e-16,0.001,True,ok
+V11,Deliberately bad settings and their correction,bad setting,"focus on a grid that is too coarse, axis intensity",235.2400492492533,250.8952452272795,0.06239734022796872,0.05,True,unreliable
+V11,Deliberately bad settings and their correction,corrected setting,"focus on a grid that is too coarse, axis intensity",250.88709750503781,250.8952452272795,3.247459805111319e-05,0.001,True,ok
+V11,Deliberately bad settings and their correction,bad setting,"beam with too few samples, radius",0.0017388468193653638,0.005,0.6522306361269272,0.05,True,unreliable
+V11,Deliberately bad settings and their correction,corrected setting,"beam with too few samples, radius",0.005,0.005,0.0,0.001,True,ok
+V12,Diffraction of a clipped Gaussian beam,axis intensity,focus of the clipped beam,155.73300558700168,155.7309939813265,1.2917182532268257e-05,0.002,True,caution
+V12,Diffraction of a clipped Gaussian beam,"focus profile (absolute, axis = 1)",focus of the clipped beam,1.0,1.0,1.2917182532298641e-05,0.001,True,caution
+V12,Diffraction of a clipped Gaussian beam,near-field profile (no limit),400 mm behind the aperture,0.8655424079512473,0.8662340928155599,0.000798496468852175,,,caution
+V13,Defocus and aberrations,axis intensity with defocus (absolute),W020 = 0.25 waves,0.8105390215886201,0.8105694691387023,3.044755008219102e-05,0.001,True,caution
+V13,Defocus and aberrations,axis intensity with defocus (absolute),W020 = 0.5 waves,0.4052156644591849,0.40528473456935116,6.90701101662694e-05,0.001,True,caution
+V13,Defocus and aberrations,axis intensity with defocus (absolute),W020 = 1 waves,1.1778243604555032e-08,1.5195743635847466e-33,1.1778243604555032e-08,0.001,True,caution
+V13,Defocus and aberrations,axis intensity with defocus (absolute),W020 = 1.7 waves,0.02290092807062616,0.022946565965052793,4.56378944266346e-05,0.001,True,caution
+V13,Defocus and aberrations,image points with Zernike error (absolute),astigmatism,0.6712911720550844,0.6713192947904871,2.8122735402758003e-05,0.001,True,caution
+V13,Defocus and aberrations,image points with Zernike error (absolute),oblique astigmatism,0.4042594588269806,0.4042768237700154,1.736494303478109e-05,0.001,True,caution
+V13,Defocus and aberrations,image points with Zernike error (absolute),coma,0.5032401739865376,0.5033464907493842,0.00010631676284655889,0.001,True,caution
+V13,Defocus and aberrations,image points with Zernike error (absolute),spherical,0.7730123465594397,0.7731961433580222,0.00018379679858249176,0.001,True,caution
+V13,Defocus and aberrations,image points with Zernike error (absolute),mixture,0.5313445321419116,0.5313968997197857,5.236757787407953e-05,0.001,True,caution
+V13,Defocus and aberrations,defocus equals focal shift,"plane 1.5 mm behind the focus, W020 = -0.117 waves",0.9559694459717638,0.9559669345290499,2.511442713903911e-06,0.001,True,caution
+V14,First-order against sampled propagation,radius,"first order, x",0.1814602729214567,0.18146027292145667,2.220446049250313e-16,0.001,True,
+V14,First-order against sampled propagation,radius,"sampled, x",0.1814600821066373,0.18146027292145667,1.0515514844433582e-06,0.001,True,ok
+V14,First-order against sampled propagation,radius,"first order, y",0.08722151808061537,0.08722151808061537,0.0,0.001,True,
+V14,First-order against sampled propagation,radius,"sampled, y",0.0872212196718108,0.08722151808061537,3.421275060699891e-06,0.001,True,ok
+V14,First-order against sampled propagation,first-order radius for a clipped beam (no limit),aperture 0.7 w: first-order optics does not apply,0.030223523693150924,0.05864775766424739,0.48466020020445444,,,caution
+V15,Near field of a rectangular aperture,"profile (absolute, plane wave = 1)",x cut 120 mm behind the aperture,1.2597808914084079,1.2609484904960033,0.0023251102277410673,0.01,True,caution
+V16,First-order conventions,distance,image behind one spherical surface,200.0,200.0,0.0,1e-09,True,
+V16,First-order conventions,distance,"plate at Brewster's angle, x",1.9922961260159437,1.9922961260159444,3.3306690738754696e-16,1e-09,True,
+V16,First-order conventions,matrix determinant (absolute),"plate, x",0.9999999999999999,1.0,1.1102230246251565e-16,1e-12,True,
+V16,First-order conventions,distance,"plate at Brewster's angle, y",4.188802604948522,4.188802604948523,2.220446049250313e-16,1e-09,True,
+V16,First-order conventions,matrix determinant (absolute),"plate, y",1.0,1.0,0.0,1e-12,True,
+V16,First-order conventions,matrix determinant (absolute),reduced coordinates,1.0,1.0,0.0,1e-12,True,
+V17,Width of rings and flat profiles,1/e2 width,plane wave inside a hole of 2 mm diameter,2.0000089021645397,2.0,4.451082269874007e-06,0.001,True,caution
+V17,Width of rings and flat profiles,1/e2 width,"hole a = 0.7 w, 100 mm behind it, x",1.3088868140428938,1.3091833169692322,0.00022647930392571958,0.001,True,caution
+V17,Width of rings and flat profiles,1/e2 width,"hole a = 0.7 w, 100 mm behind it, y",1.3088868140428938,1.3091833169692322,0.00022647930392571958,0.001,True,caution
+V17,Width of rings and flat profiles,1/e2 width,"hole a = 1 w, 100 mm behind it, x",1.7652989863336046,1.7642830684535842,0.000575824763149102,0.001,True,ok
+V17,Width of rings and flat profiles,1/e2 width,"hole a = 1 w, 100 mm behind it, y",1.7652989863336046,1.7642830684535842,0.000575824763149102,0.001,True,ok
+V17,Width of rings and flat profiles,1/e2 width,"hole a = 1 w, 700 mm behind it, x",1.7078604407545006,1.707865930974624,3.214666926654175e-06,0.001,True,caution
+V17,Width of rings and flat profiles,1/e2 width,"hole a = 1 w, 700 mm behind it, y",1.7078604407545006,1.707865930974624,3.214666926654175e-06,0.001,True,caution
+V17,Width of rings and flat profiles,1/e2 width,"hole a = 1.3 w, 700 mm behind it, x",1.932842254810588,1.9331922564587247,0.00018104854649991786,0.001,True,caution
+V17,Width of rings and flat profiles,1/e2 width,"hole a = 1.3 w, 700 mm behind it, y",1.932842254810588,1.9331922564587247,0.00018104854649991786,0.001,True,caution

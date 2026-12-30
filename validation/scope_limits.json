@@ -1,0 +1,9 @@
+{
+ "note": "Limits of the scope study, written before its first run. 1e-9 for grating orders, where the sampled and the exact solution are the same finite sum, as in nearfield_limits.json. 1e-9 for the power against a reference of the same theory: a private calculation before this file had shown 7e-12 for the diverging beam, so that single row is not a blind test. A nested-grid result may be called converged only if its power is right within 1e-6, and a field may be called ok for further propagation only if it is right within 1e-3.",
+ "complex ratio of oblique orders": 1e-9,
+ "share of decaying light in the check": 1e-9,
+ "field after the distance zero": 0.0,
+ "power against a reference of the same theory": 1e-9,
+ "power called converged": 1e-6,
+ "field called ok for propagation": 1e-3
+}

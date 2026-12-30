@@ -1,0 +1,20 @@
+{
+ "note": "Fixed before the recorded run. The recorded run stores the SHA-256 of this file. Errors are relative unless the quantity says otherwise.",
+ "V01": {"radius": 1e-4, "field": 1e-3, "axis phase (rad)": 1e-4, "why": "smooth beam, far above the sampling limits; the exact transfer function differs from the paraxial formula by about (half angle)^2"},
+ "V02": {"waist radius": 1e-3, "waist position / Rayleigh range": 1e-2, "why": "paraxial formula of Self; position from a parabola through sampled radii"},
+ "V03": {"output radius": 1e-3, "field": 1e-2, "why": "two lenses and two changes of grid"},
+ "V04": {"profile (absolute, axis = 1)": 1e-3, "axis intensity": 1e-3, "first dark ring": 1e-3, "encircled energy (absolute)": 3e-3, "why": "rim cells cause a power error of about dx / 3a = 1.7e-3 for 200 samples per radius"},
+ "V05": {"profile (absolute, axis = 1)": 1e-3, "why": "separable aperture, rim on cell boundaries or weighted cells"},
+ "V06": {"transmitted power": 2e-3, "transmitted power from open areas": 5e-4, "elliptic estimate": 1e-6, "why": "rim cells, 100 samples per beam radius; the estimate is a one-dimensional integral"},
+ "V07": {"power change": 1e-12, "why": "unitary transfer function; only rounding"},
+ "V08": {"field after the round trip": 1e-10, "why": "inverse transfer function without evanescent or removed components"},
+ "V09": {"field difference of the methods": 1e-3, "why": "phase error k z theta^4 / 8 is below 1e-4 rad in this case"},
+ "V10": {"axis intensity at the finest grid": 5e-3, "observed order": 1.0, "why": "sharp rim: at least first-order convergence expected"},
+ "V11": {"why": "a bad setting must have an error above 5 percent AND the status unreliable; the corrected setting an error below 1e-3 AND a status other than unreliable", "smallest bad error": 0.05, "largest corrected error": 1e-3},
+ "V12": {"focus profile (absolute, axis = 1)": 1e-3, "axis intensity": 2e-3, "why": "clipped Gaussian beam against radial integration"},
+ "V13": {"axis intensity with defocus (absolute)": 1e-3, "image points with Zernike error (absolute)": 1e-3, "defocus equals focal shift": 1e-3, "why": "smooth phase on a pupil with 100 samples per radius"},
+ "V14": {"radius": 1e-3, "why": "second moment of a Gaussian beam equals the first-order radius"},
+ "V15": {"profile (absolute, plane wave = 1)": 1e-2, "why": "near field of a sharp rectangle; the band-limited grid rounds the fastest fringes"},
+ "V16": {"distance": 1e-9, "matrix determinant (absolute)": 1e-12, "why": "closed forms, only rounding"},
+ "V17": {"1/e2 width": 1e-3, "why": "same limit as the radius in V14; added with the correction of width_at and fixed before its first run"}
+}

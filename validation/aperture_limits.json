@@ -1,0 +1,6 @@
+{
+ "note": "Limits of the aperture study. Written before its first run. The limit of V06 (transmitted power, 2e-3) is read from limits.json and is the same for all methods. The other limits belong to the new method quadrature only: 1e-6 with at least 25 samples per beam radius; 1e-4 with 8, where polynomials of degree 7 still follow a Gaussian profile.",
+ "power, fine grid": 1e-6,
+ "power, 8 samples per beam radius": 1e-4,
+ "error above its estimate": 1.0
+}

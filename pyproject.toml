@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beampropagationlab"
+version = "0.1.1rc4"
+description = "Gaussian beam engineering and sampled scalar beam propagation with checks of the numerical sampling"
+readme = "PYPI.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "MR-AMJAD" }]
+maintainers = [{ name = "MR-AMJAD" }]
+keywords = ["optics", "gaussian-beams", "beam-propagation", "fourier-optics", "diffraction", "abcd-matrix"]
+dependencies = ["numpy>=1.24", "opticalagent-core>=0.9,<0.10"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Operating System :: Microsoft :: Windows",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.7"]
+
+[project.scripts]
+beampropagationlab = "beampropagationlab.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/MR-AMJAD/BeamPropagationLab"
+Source = "https://github.com/MR-AMJAD/BeamPropagationLab"
+Issues = "https://github.com/MR-AMJAD/BeamPropagationLab/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+beampropagationlab = ["reference/*.json"]

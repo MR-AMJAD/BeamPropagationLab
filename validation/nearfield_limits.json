@@ -1,0 +1,14 @@
+{
+ "note": "Limits of the near-field benchmark. Written before its first run. Reasons: 1e-9 where the sampled and the exact solution are the same finite sum; 1e-2 for spots near or below the wavelength, as for sharp edges in limits.json, because a finite window cuts light at grazing angles; 1e-3 for smooth beams as in limits.json.",
+ "complex ratio of two orders": 1e-9,
+ "decay of the amplitude": 1e-9,
+ "field of a spot near the wavelength": 1e-2,
+ "field of the finest grid": 1e-2,
+ "same wavelength in the medium, same field": 1e-12,
+ "order in a medium": 1e-9,
+ "round trip of the propagating part": 1e-9,
+ "decaying part left after a backward step": 1e-12,
+ "power after the step": 1e-9,
+ "power lost equals the recorded step": 1e-12,
+ "wrong setting is marked": 1e-3
+}
