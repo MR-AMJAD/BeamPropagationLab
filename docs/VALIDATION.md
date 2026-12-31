@@ -1,6 +1,6 @@
 # Validation
 
-Recorded run of `python -m validation.run validation/results.json` with Python 3.12.4 and numpy 2.5.5, package 0.1.1rc4.
+Recorded run of `python -m validation.run validation/results.json` with Python 3.12.4 and numpy 2.5.5, package 0.1.1.
 
 **111 of 112 limits met, 1 not met, 6 values without a limit.** Everything here is a comparison of calculations. Nothing was measured.
 

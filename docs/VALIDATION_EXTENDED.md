@@ -1,6 +1,6 @@
 # Extended validation
 
-Recorded run of `python -m validation.extended validation/extended_results.json` with Python 3.12.4 and numpy 2.5.5, package 0.1.1rc4.
+Recorded run of `python -m validation.extended validation/extended_results.json` with Python 3.12.4 and numpy 2.5.5, package 0.1.1.
 
 **87 of 87 limits met.** Comparison of calculations; nothing was measured. Package and benchmark have the same author.
 

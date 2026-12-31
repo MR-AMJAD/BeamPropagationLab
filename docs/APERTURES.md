@@ -1,6 +1,6 @@
 # Power behind a circular opening
 
-Recorded run of `python -m validation.aperture validation/aperture_results.json` with Python 3.12.4, numpy 2.5.5, package 0.1.1rc4.
+Recorded run of `python -m validation.aperture validation/aperture_results.json` with Python 3.12.4, numpy 2.5.5, package 0.1.1.
 
 **V06 of the main benchmark stays a failed row.** Its method, its limit of 0.002 and its result are unchanged. This study compares its method with others and describes the new function
 `clipped_power`. Its own limits were written before the first run and not changed (SHA-256 `03998b6f0837be34a79be01fa7adcdb80d87308057cf8cb8b523a30121303083`).
@@ -98,7 +98,7 @@ the recorded run.
 
 ## Why the diverging beam is missed
 
-Earlier texts named the propagation or its sampling as the cause. That was wrong. The scope study (`python -m validation.scope`, package 0.1.1rc4, limits in `validation/scope_limits.json`)
+Earlier texts named the propagation or its sampling as the cause. That was wrong. The scope study (`python -m validation.scope`, package 0.1.1, limits in `validation/scope_limits.json`)
 compares the same power with a second reference: a sum over plane waves with the exact square root, by quadrature, without a Fourier transform and without this package.
 
 | calculation | relative difference to the paraxial closed form (reference of the row) | relative difference to a reference of the same theory |

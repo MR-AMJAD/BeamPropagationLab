@@ -1,5 +1,5 @@
 """Gaussian beams and sampled scalar fields with checks of the numerical sampling (simulation)."""
-__version__ = "0.1.1rc4"
+__version__ = "0.1.1"
 
 from .beam import AstigmaticBeam, GaussianBeam, convert_width
 from .checks import MemoryLimitError, SamplingError, SamplingWarning, set_memory_limit

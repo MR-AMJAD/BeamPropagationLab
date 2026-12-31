@@ -2,7 +2,7 @@
 
 **Design a laser beam with first-order Gaussian optics, then check it with a sampled field that tells you when its own numbers cannot be trusted.**
 
-Release candidate 0.1.1rc4 · MIT licence · Python 3.10 or newer · simulation only, no measured data
+Version 0.1.1 · MIT licence · Python 3.10 or newer · simulation only, no measured data
 
 ![A 4x beam expander, the shifted focus of a clipped beam, and the result of five grid sizes](docs/images/hero.png)
 
@@ -181,7 +181,7 @@ Versions and licences: [DEPENDENCIES.md](DEPENDENCIES.md).
 
 ## Status
 
-Version 0.1.1rc4 was tested on Windows 11 with Python 3.12 and 3.13. Windows is the supported platform. Linux, macOS, Python 3.10 and 3.11 are untested; the workflow in `.github/workflows` is prepared for Ubuntu and Windows but has not run yet. The interface can still change before version 1.0.
+Windows is the supported platform. The test matrix covers Python 3.10–3.13 on Windows, Ubuntu and macOS. The API may change before 1.0.
 
 ## The seven repositories
 

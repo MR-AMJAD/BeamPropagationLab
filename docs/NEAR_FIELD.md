@@ -1,6 +1,6 @@
 # Near field and conventions
 
-Recorded run of `python -m validation.nearfield validation/nearfield_results.json` with Python 3.12.4, numpy 2.5.5, package 0.1.1rc4.
+Recorded run of `python -m validation.nearfield validation/nearfield_results.json` with Python 3.12.4, numpy 2.5.5, package 0.1.1.
 
 **74 of 74 limits met.** Comparison of calculations; nothing was measured. Package and benchmark have the same author.
 
@@ -34,7 +34,7 @@ The amplitudes alone were right, so a test of the decay did not notice it. Beams
 
 ## What was checked
 
-* **Many oblique orders at once** (scope study, `python -m validation.scope`, package 0.1.1rc4). Eight orders with positive and negative directions, up to near the largest frequency of the grid, propagating and decaying ones mixed, for
+* **Many oblique orders at once** (scope study, `python -m validation.scope`, package 0.1.1). Eight orders with positive and negative directions, up to near the largest frequency of the grid, propagating and decaying ones mixed, for
   the indices 1, 1.33, 1.5 and 2.4, an even and an odd grid with unequal steps, and distances from 0 to 40 wavelengths. Largest error of a complex ratio to the undiffracted order: 4e-14, limit 1e-9. At distance zero
   the field is returned unchanged. The share of decaying light in the check EVANESCENT agrees with the exact share within 1e-17; 32 of 32 moved fields are marked *unreliable* for it, although the scalar solution is right.
 * **Phase and decay (N01).** Six periods from 3 to 0.5 wavelengths, three distances. A component below the wavelength must decay by exp(-kz√(λ²/p² - 1)) and must not get a phase of its own.

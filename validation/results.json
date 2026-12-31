@@ -1,5 +1,5 @@
 {
- "package_version": "0.1.1rc4",
+ "package_version": "0.1.1",
  "limits_sha256": "e617436f160bc7a882b65cec175b13b4d965a2bf3832ae0a622bd1cbe34fd51e",
  "python": "3.12.4",
  "numpy": "2.5.5",

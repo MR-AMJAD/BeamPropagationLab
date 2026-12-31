@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "beampropagationlab"
-version = "0.1.1rc4"
+version = "0.1.1"
 description = "Gaussian beam engineering and sampled scalar beam propagation with checks of the numerical sampling"
 readme = "PYPI.md"
 requires-python = ">=3.10"

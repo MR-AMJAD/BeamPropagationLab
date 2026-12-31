@@ -1,7 +1,7 @@
 {
  "python": "3.12.4",
  "numpy": "2.5.5",
- "package": "0.1.1rc4",
+ "package": "0.1.1",
  "limits_sha256": "d682e19cca2d4d08cd54ce564ce2edf9ee89ac987b1bd6a9bb4607561871fc96",
  "rows": [
   {

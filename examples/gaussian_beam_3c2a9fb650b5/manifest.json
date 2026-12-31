@@ -10,7 +10,7 @@
   "origin": "public-core",
   "outputs_digest": "103eb44e554a2f890e5638e57fb05b32cc4da4fc25a447479599c6d9ff351aa2",
   "package": "beampropagationlab",
-  "package_version": "0.1.1rc4",
+  "package_version": "0.1.1",
   "platform": "Windows",
   "python": "3.12.4",
   "schema": "opticalagent.run/1"

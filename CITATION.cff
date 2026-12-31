@@ -5,7 +5,7 @@ title: "BeamPropagationLab"
 abstract: "Gaussian beam engineering and sampled scalar beam propagation with checks of the numerical sampling."
 authors:
   - name: "MR-AMJAD"
-version: "0.1.1rc4"
+version: "0.1.1"
 license: MIT
 repository-code: "https://github.com/MR-AMJAD/BeamPropagationLab"
 keywords:
